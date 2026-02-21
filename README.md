@@ -2,7 +2,7 @@
 
 A manual QA project covering the customer-facing frontend of the OpenCart e-commerce platform at [demo.opencart.com](https://demo.opencart.com).
 
-![Example Image](preview.png)
+![Example Image](img.png)
 
 ---
 
